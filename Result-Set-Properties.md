@@ -1,5 +1,4 @@
-# Result Set Properties
-=======================
+----------------------
 A result set is the object that will show in the result list only when there is a opening bracket found.  If no bracket has been found and the last character has been iterated over, the Result set will not be returned as a result of the parse function.  
 
 Main Properties
