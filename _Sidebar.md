@@ -2,4 +2,5 @@
 
 ## Result
 [Final Result Overview](https://github.com/DaClan008/g2-bracket-parser/wiki/Final-Result-Object-Overview)<br />
-[Result Set Properties](https://github.com/DaClan008/g2-bracket-parser/wiki/Result-Set-Properties)
+[Result Set Properties](https://github.com/DaClan008/g2-bracket-parser/wiki/Result-Set-Properties)<br />
+[Children Properties](https://github.com/DaClan008/g2-bracket-parser/wiki/Children-Properties)
