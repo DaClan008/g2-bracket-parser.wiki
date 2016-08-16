@@ -1,6 +1,4 @@
-# Match / Child Propertis
-=========================
-
+-----------------------
 The match property under the Result Set and the child property is derived from the same object.  Each of these objects represent potentially a fully closed bracket pair.  The match property of the result set is just the top most parent of these objects.
 
 The following properties could be found in each of these objects:
