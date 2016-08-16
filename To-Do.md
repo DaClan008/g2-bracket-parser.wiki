@@ -1,5 +1,3 @@
-# To-Do
-
 1.  Finish documenting the wiki
     *  Explain the code structures
     *  Make sure the menu's are correct
