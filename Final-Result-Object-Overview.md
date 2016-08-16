@@ -1,6 +1,4 @@
-# Result
-========
-
+--------
 The result object will typically have the following structure for following string:
 "The first part of string {within brackets {child1} some more data {child2} } the second part {last brackets} the end
 
