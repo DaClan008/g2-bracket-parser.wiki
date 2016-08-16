@@ -1,0 +1,1 @@
+[Home](https://github.com/DaClan008/g2-bracket-parser/wiki)
