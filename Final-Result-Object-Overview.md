@@ -69,3 +69,17 @@ The result set does not lose any information that goes before the first bracket,
 Inside a result set there are a few properties.  The first opening bracket information is found under match.  Each result set can only have one match object.  Each match object can however have anything from 0 to an infinite number of children.
 
 Seeing that the match object itself and the children are the same type of object, the children could also have multiple children.  They will also have access and record the same type of data.  Have a look at the Children properties page for more information on the properties that are available for these objects.
+
+## Index Value Details
+----------------
+
+````
+    some string { this is #{ inside another } bracket }
+    0123456789..||........|||..............|||........|
+    ^           ^^        ^^^              ^^^       ^^
+    '-- start---'|        |||              |||       |'-end
+   contentStart--'        |||              |||       '--contentEnd
+             prefixStart--'||              ||'-- endStart
+            bracketStart---'|              |'--- end
+              contentStart--'              '---contentEnd
+````
