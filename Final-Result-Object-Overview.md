@@ -1,6 +1,6 @@
 --------
 ## The concept
-![](https://drive.google.com/file/d/0B27oiKQLbhhpM0dackNxZzFDdG8/view?usp=sharing)
+![](https://plus.google.com/u/0/114705093118133044044/posts/6RQCgQKvqF3?pid=6320293392779258706&oid=114705093118133044044&authkey=CN_Lj_LPxOiofA)
 
 ## Example
 ----------
