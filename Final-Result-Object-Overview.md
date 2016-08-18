@@ -1,23 +1,33 @@
 --------
+## The concept
+![start { inside { child 1 } end 1 } end](https://docs.google.com/drawings/d/11HbC7hPW5pN8Et8y8vv0qyYqZ3-YKVq8L043zVANsxg/edit?usp=sharing)
+
+
+## Example
+----------
 The result object will typically have the following structure for following string:
-"The first part of string {within brackets {child1} some more data {child2} } the second part {last brackets} the end
+"The first part of string {within brackets {child1} some more data {child2} close bracket} the second part {last brackets} the end
 
 ```json
 [
     {
-        "src": "The first part of string {within brackets {child1} some more data {child2} }",
-        "content": "{within brackets {child1} some more data {child2} }",
+        "src": "The first part of string {within brackets {child1} some more data {child2} close bracket}",
+        "content": "{within brackets {child1} some more data {child2} close bracket}",
         "match": {
-                     "src": "{within brackets {child1} some more data {child2} }",
-                     "content": "within brackets {child1} some more data {child2} ",
+                     "src": "{within brackets {child1} some more data {child2} close bracket}",
+                     "content": "within brackets {child1} some more data {child2} close bracket",
+                     "startString": "",
+                     "endString": " close bracket",
                      "children": [
                                      {
-                                         "src": "{child1}",
+                                         "src": "within bracket {child1}",
                                          "content": "child1",
+                                         "startString": "within brackets"
                                      },
                                      {
-                                         "src": "{child2}",
+                                         "src": "some more data {child2}",
                                          "content": "child2",
+                                         "startString": "some more data"
                                      }
                                  ],
 
@@ -29,6 +39,7 @@ The result object will typically have the following structure for following stri
         "match": {
                      "src": "{last brackets}",
                      "content": "last brackets",
+                     "startString": ""
                  },
     }
 ]
