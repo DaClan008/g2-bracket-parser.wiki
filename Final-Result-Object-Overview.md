@@ -83,3 +83,24 @@ Seeing that the match object itself and the children are the same type of object
             bracketStart---'|              |'--- end
               contentStart--'              '---contentEnd
 ````
+Therefore:
+ResultSet:<br />
+   * start = 0
+   * end = 50
+
+match: <br />
+   * start = 12
+   * contentStart = 13
+   * endStart = 41
+   * contentEnd = 49
+   * end = 50
+
+match-children[0]:<br />
+   * start = 13
+   * prefixStart = 21
+   * bracketStart = 22
+   * contentStart = 23
+   * contentEnd = 38
+   * end = 39
+
+
