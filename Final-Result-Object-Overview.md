@@ -1,6 +1,6 @@
 --------
 ## The concept
-![start { inside { child 1 } end 1 } end](https://docs.google.com/drawings/d/11HbC7hPW5pN8Et8y8vv0qyYqZ3-YKVq8L043zVANsxg/edit?usp=sharing)
+![start { inside { child 1 } end 1 } end](https://drive.google.com/file/d/0B27oiKQLbhhpcEcxdEFJaEtCalk/view?usp=sharing)
 
 
 ## Example
