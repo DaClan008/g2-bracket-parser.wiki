@@ -1,4 +1,4 @@
---------
+![](https://drive.google.com/file/d/0B27oiKQLbhhpM0dackNxZzFDdG8/view?usp=sharing)--------
 ## The concept
 ![start { inside { child 1 } end 1 } end](https://drive.google.com/file/d/0B27oiKQLbhhpM0dackNxZzFDdG8/view?usp=sharing)
 
