@@ -1,6 +1,24 @@
 --------
 ## The concept
-![](https://plus.google.com/u/0/114705093118133044044/posts/6RQCgQKvqF3?pid=6320293392779258706&oid=114705093118133044044&authkey=CN_Lj_LPxOiofA)
+![](https://github.com/DaClan008/g2-bracket-parser/blob/DaClan008-Visuals/Untitled%20drawing.png)
+
+The **`returned result`** from running parse function is an array of "`ResultSets`".  Please note that the "End" in red is completely ignored by the returned result array as it has no matching brackets that in that section.  Thus the returned array only contain `ResultSet` objects.
+
+Each `resultSet` has one `match` item.  This is the top most bracket pair for that given `resultset`.
+
+The **`match`** item may have either a string as its content, or an array of children with an endString.
+
+The idea behind the **`Child`** object is to give detail of any `startString` and `content`.  But a child may also contain an arry of children itself, and also contain an 'endString'.
+
+If you parse through any children array from 0 to length - 1 and print out the src property you will be able to build the string from scratch again.
+
+The **`content`** property contains the entire string inside the bracket (excluding the bracket itself).  More detail about the bracket could be found in the bracket property of each child / match.
+
+The child's **`src`** property is made up of startString + content of all children + endString and brackets.
+
+The **'startString`** is either an empty string or contains all data before the bracket (the resultset does not have a startString though, only child elements will have).
+
+The **`endString`** contains the string after the final child (i.e. if no further opening brackets is found, but there are still some characters left after the previous child has closed it's brackets.  (the resultset does not have an endString, and as said before the end at this level will be discarded).
 
 ## Example
 ----------
