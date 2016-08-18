@@ -19,6 +19,7 @@ A result set has the following main properties:
 Further Properties
 ------------------
 Other properties could also be found on the object.  These are:
+
 | Property | Information 
 | -------: | :-----------
 | prefixedChildren | A boolean indicating whether or not any of the children has make use of a prefix in front of a bracket, or to determine an opening bracket exist.
